@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OrderManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\data\\ordermanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\data\\ordermanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|d:\\ordermanagementsystem\\ordermanagementsystem\\validators\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F971A6-8525-4928-AB0F-81B6417D6AA2}|OrderManagementSystem\\OrderManagementSystem.csproj|solutionrelative:ordermanagementsystem\\validators\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Models\\Enums\\UserRole.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\Enums\\UserRole.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Models\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T23:06:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\appsettings.json",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\appsettings.json",
+              "RelativeToolTip": "OrderManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T22:55:22.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAIA4wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:39:30.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Controllers\\InvoiceController.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:39:24.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:34:12.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBCwBYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:30:30.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderManagementDbContext.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Data\\OrderManagementDbContext.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Data\\OrderManagementDbContext.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Data\\OrderManagementDbContext.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Data\\OrderManagementDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAOwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:27:07.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Services\\UserService.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Services\\UserService.cs*",
+              "RelativeToolTip": "OrderManagementSystem\\Services\\UserService.cs*",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAtwGIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:25:49.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterRequestValidator.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Validators\\RegisterRequestValidator.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Validators\\RegisterRequestValidator.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Validators\\RegisterRequestValidator.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Validators\\RegisterRequestValidator.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:25:27.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "OrderManagementSystem\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:25:04.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Models\\Customer.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\Customer.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:24:47.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Models\\User.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:24:32.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Program.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Program.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAA4wGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T21:51:43.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "OrderManagementSystem\\Controllers\\CustomersController.cs",
+              "ToolTip": "D:\\OrderManagementSystem\\OrderManagementSystem\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "OrderManagementSystem\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAEA4wAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T21:51:16.176Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
